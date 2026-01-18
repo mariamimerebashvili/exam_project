@@ -1,0 +1,90 @@
+[
+  {
+    "id": "m-001",
+    "title": "Neon Drift",
+    "description": "A street racer discovers a hidden AI guiding the city's traffic—and the AI is choosing who lives and who crashes.",
+    "rating": 8.2,
+    "category": "Action",
+    "poster_url": "https://picsum.photos/seed/neon-drift-poster/400/600",
+    "banner_url": "https://picsum.photos/seed/neon-drift-banner/1600/900",
+    "year": 2023,
+    "featured": true
+  },
+  {
+    "id": "m-002",
+    "title": "Quiet Orbit",
+    "description": "Two astronauts on a silent station must decide whether to return to Earth—or keep a world-changing discovery secret.",
+    "rating": 7.7,
+    "category": "Sci‑Fi",
+    "poster_url": "https://picsum.photos/seed/quiet-orbit-poster/400/600",
+    "banner_url": "https://picsum.photos/seed/quiet-orbit-banner/1600/900",
+    "year": 2021,
+    "featured": false
+  },
+  {
+    "id": "m-003",
+    "title": "Midnight Laughs",
+    "description": "A struggling comedian takes a late-night gig that spirals into a series of ridiculous mysteries across the city.",
+    "rating": 7.1,
+    "category": "Comedy",
+    "poster_url": "https://picsum.photos/seed/midnight-laughs-poster/400/600",
+    "banner_url": "https://picsum.photos/seed/midnight-laughs-banner/1600/900",
+    "year": 2020,
+    "featured": false
+  },
+  {
+    "id": "m-004",
+    "title": "Glass Letters",
+    "description": "A librarian finds unsent love letters hidden in old books—and follows them to a truth that changes her family forever.",
+    "rating": 8.5,
+    "category": "Drama",
+    "poster_url": "https://picsum.photos/seed/glass-letters-poster/400/600",
+    "banner_url": "https://picsum.photos/seed/glass-letters-banner/1600/900",
+    "year": 2022,
+    "featured": false
+  },
+  {
+    "id": "m-005",
+    "title": "The Last Recipe",
+    "description": "A chef returns to her hometown to save a failing restaurant and ends up rebuilding a community around one forgotten dish.",
+    "rating": 7.9,
+    "category": "Family",
+    "poster_url": "https://picsum.photos/seed/the-last-recipe-poster/400/600",
+    "banner_url": "https://picsum.photos/seed/the-last-recipe-banner/1600/900",
+    "year": 2019,
+    "featured": false
+  },
+  {
+    "id": "m-006",
+    "title": "Shadow Courier",
+    "description": "A bike messenger in a surveillance state delivers one package too many—and becomes the target of both rebels and authorities.",
+    "rating": 8.0,
+    "category": "Thriller",
+    "poster_url": "https://picsum.photos/seed/shadow-courier-poster/400/600",
+    "banner_url": "https://picsum.photos/seed/shadow-courier-banner/1600/900",
+    "year": 2024,
+    "featured": false
+  },
+  {
+    "id": "m-007",
+    "title": "Ocean of Stars",
+    "description": "An underwater archaeologist uncovers an ancient map that points not to treasure—but to a message meant for the future.",
+    "rating": 7.6,
+    "category": "Adventure",
+    "poster_url": "https://picsum.photos/seed/ocean-of-stars-poster/400/600",
+    "banner_url": "https://picsum.photos/seed/ocean-of-stars-banner/1600/900",
+    "year": 2018,
+    "featured": false
+  },
+  {
+    "id": "m-008",
+    "title": "Paper Planets",
+    "description": "A teacher and a student build a model solar system for a contest—then use it to navigate grief, hope, and second chances.",
+    "rating": 8.1,
+    "category": "Drama",
+    "poster_url": "https://picsum.photos/seed/paper-planets-poster/400/600",
+    "banner_url": "https://picsum.photos/seed/paper-planets-banner/1600/900",
+    "year": 2017,
+    "featured": false
+  }
+]
